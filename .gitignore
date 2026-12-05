@@ -1,0 +1,10 @@
+# Secretos y datos locales — nunca se suben
+.env
+conversations.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
